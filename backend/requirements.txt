@@ -1,0 +1,11 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+joblib>=1.4
+elasticsearch[async]>=8.15,<9
+geoip2>=4.8
+firebase-admin>=6.5
+python-dotenv>=1.0

@@ -1,0 +1,29 @@
+name: nids_dashboard
+description: AI-powered real-time NIDS - SOC dashboard (3 screens).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1      # MIT  - state management
+  dio: ^5.4.3                   # MIT  - HTTP
+  web_socket_channel: 3.0.3    # BSD  - WebSocket
+  flutter_map: ^7.0.2           # BSD-3 - OpenStreetMap map
+  latlong2: ^0.9.1              # Apache-2.0
+  fl_chart: ^0.69.0             # MIT  - charts
+  firebase_core: ^3.6.0         # BSD-3 - Firebase init
+  firebase_auth: ^5.3.1         # BSD-3 - sign-in / sign-up / session
+  cloud_firestore: ^5.4.4       # BSD-3 - user profiles (users/{uid})
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

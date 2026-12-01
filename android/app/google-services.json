@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "381023047633",
+    "firebase_url": "https://nids-20303-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "nids-20303",
+    "storage_bucket": "nids-20303.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:381023047633:android:d2c79e64b77e4620631af0",
+        "android_client_info": {
+          "package_name": "com.example.nids"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "381023047633-n3ctu4aatdknj1ss8mq9k96rokgpodrs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQnQmcrkotF0q9j4AKk5hIft_34lYdoIk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "381023047633-n3ctu4aatdknj1ss8mq9k96rokgpodrs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "381023047633-of5fpdrt8jm6f1cql4uuus04i3cob5hl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nids"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
