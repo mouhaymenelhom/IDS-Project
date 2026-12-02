@@ -1,0 +1,281 @@
+{
+  "evaluated_on": "unsw_test.csv",
+  "profile": "compat",
+  "trained_at": "2026-12-02T20:29:01.429471+00:00",
+  "dataset": {
+    "train_rows": 82332,
+    "test_rows": 175341,
+    "features": [
+      "dur",
+      "spkts",
+      "dpkts",
+      "sbytes",
+      "dbytes",
+      "rate",
+      "sload",
+      "dload",
+      "sinpkt",
+      "dinpkt",
+      "smean",
+      "dmean",
+      "proto"
+    ],
+    "excluded_profile_features": [],
+    "class_distribution_train": {
+      "Normal": 37000,
+      "Generic": 18871,
+      "Exploits": 11132,
+      "Fuzzers": 6062,
+      "DoS": 4089,
+      "Reconnaissance": 3496,
+      "Analysis": 677,
+      "Backdoor": 583,
+      "Shellcode": 378,
+      "Worms": 44
+    },
+    "class_distribution_test": {
+      "Normal": 56000,
+      "Generic": 40000,
+      "Exploits": 33393,
+      "Fuzzers": 18184,
+      "DoS": 12264,
+      "Reconnaissance": 10491,
+      "Analysis": 2000,
+      "Backdoor": 1746,
+      "Shellcode": 1133,
+      "Worms": 130
+    },
+    "test_rows_identical_to_train": 66709
+  },
+  "accuracy": 0.7468019459225167,
+  "macro": {
+    "precision": 0.5566865525639091,
+    "recall": 0.49071106273099224,
+    "f1": 0.4991695716701387
+  },
+  "weighted": {
+    "precision": 0.7813484374033087,
+    "recall": 0.7468019459225167,
+    "f1": 0.7438182219371485
+  },
+  "binary_attack_vs_normal": {
+    "precision": 0.9727821358281488,
+    "recall": 0.873890783553012,
+    "f1": 0.9206885897152947
+  },
+  "labels": [
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Normal",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "per_class": {
+    "Analysis": {
+      "precision": 0.049951969260326606,
+      "recall": 0.026,
+      "f1-score": 0.03419927655376521,
+      "support": 2000.0
+    },
+    "Backdoor": {
+      "precision": 0.06498628257887518,
+      "recall": 0.2170675830469645,
+      "f1-score": 0.10002639218791237,
+      "support": 1746.0
+    },
+    "DoS": {
+      "precision": 0.3349023628652654,
+      "recall": 0.5859425962165689,
+      "f1-score": 0.4262032561311942,
+      "support": 12264.0
+    },
+    "Exploits": {
+      "precision": 0.8223293947431879,
+      "recall": 0.5106159973647172,
+      "f1-score": 0.6300251256281407,
+      "support": 33393.0
+    },
+    "Fuzzers": {
+      "precision": 0.7020278982534287,
+      "recall": 0.32935547734271886,
+      "f1-score": 0.4483623432528542,
+      "support": 18184.0
+    },
+    "Generic": {
+      "precision": 0.9701911706740244,
+      "recall": 0.98455,
+      "f1-score": 0.9773178479253524,
+      "support": 40000.0
+    },
+    "Normal": {
+      "precision": 0.7791052662478718,
+      "recall": 0.9478928571428571,
+      "f1-score": 0.8552508619856282,
+      "support": 56000.0
+    },
+    "Reconnaissance": {
+      "precision": 0.9039385206532181,
+      "recall": 0.7175674387570299,
+      "f1-score": 0.8000425102290238,
+      "support": 10491.0
+    },
+    "Shellcode": {
+      "precision": 0.4119601328903654,
+      "recall": 0.21888790820829657,
+      "f1-score": 0.2858789625360231,
+      "support": 1133.0
+    },
+    "Worms": {
+      "precision": 0.5274725274725275,
+      "recall": 0.36923076923076925,
+      "f1-score": 0.4343891402714932,
+      "support": 130.0
+    },
+    "accuracy": 0.7468019459225167,
+    "macro avg": {
+      "precision": 0.5566865525639091,
+      "recall": 0.49071106273099224,
+      "f1-score": 0.4991695716701387,
+      "support": 175341.0
+    },
+    "weighted avg": {
+      "precision": 0.7813484374033087,
+      "recall": 0.7468019459225167,
+      "f1-score": 0.7438182219371485,
+      "support": 175341.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      52,
+      283,
+      1028,
+      18,
+      9,
+      36,
+      572,
+      1,
+      1,
+      0
+    ],
+    [
+      44,
+      379,
+      1054,
+      107,
+      23,
+      40,
+      81,
+      12,
+      4,
+      2
+    ],
+    [
+      358,
+      1955,
+      7186,
+      1415,
+      191,
+      288,
+      767,
+      66,
+      36,
+      2
+    ],
+    [
+      458,
+      2523,
+      9335,
+      17051,
+      462,
+      503,
+      2501,
+      465,
+      65,
+      30
+    ],
+    [
+      52,
+      284,
+      1090,
+      432,
+      5989,
+      110,
+      10005,
+      54,
+      161,
+      7
+    ],
+    [
+      9,
+      33,
+      227,
+      202,
+      39,
+      39382,
+      101,
+      2,
+      4,
+      1
+    ],
+    [
+      2,
+      0,
+      238,
+      696,
+      1628,
+      147,
+      53082,
+      150,
+      56,
+      1
+    ],
+    [
+      66,
+      374,
+      1254,
+      663,
+      57,
+      59,
+      463,
+      7528,
+      27,
+      0
+    ],
+    [
+      0,
+      1,
+      43,
+      103,
+      125,
+      22,
+      543,
+      48,
+      248,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      48,
+      8,
+      5,
+      17,
+      2,
+      0,
+      48
+    ]
+  ],
+  "latency": {
+    "single_flow_ms_mean": 28.530435666519526,
+    "single_flow_ms_p95": 44.20870499161538,
+    "batch_1000_ms": 50.36690001725219,
+    "throughput_flows_per_s": 19854.30907317047
+  }
+}
